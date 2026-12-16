@@ -25,7 +25,7 @@ def _naive(ts, ids):
     out = []
     for i in range(len(ts)):
         prev = [j for j in range(i) if ids[j] == ids[i]]
-        dts = [ts[k] - ts[j] for j, k in zip(prev, prev[1:] + [i], strict=True)]
+        dts = [ts[k] - ts[j] for j, k in zip(prev, prev[1:] + [i], strict=True)] if prev else []
         dt = dts[-1] if dts else -1.0
         mean10 = float(np.mean(dts[-10:])) if dts else -1.0
         same = sum(1 for j in prev + [i] if ts[j] > ts[i] - 0.1)
