@@ -1,0 +1,8 @@
+-r requirements.txt
+# Tests, lint and notebook execution, exact pins.
+pytest==9.2.0
+ruff==0.17.7
+PyYAML==6.0.5
+nbclient==0.10.4
+nbconvert==7.17.0
+ipykernel==7.2.0
