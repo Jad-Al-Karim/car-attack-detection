@@ -148,3 +148,7 @@ env/
 *.csv
 normal_run_data.txt
 final_train_ready_scrubbed.csv
+# Pipeline outputs (FIX_PLAN decision 11/12/17): caches and model binaries stay local
+data/
+artifacts/
+*.npz
