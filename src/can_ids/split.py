@@ -1,4 +1,4 @@
-"""Time-ordered split by attack burst (FIX_PLAN decision 2; fixes B1 random split, N5, N4 leak).
+"""Time-ordered split by attack burst (no random split; the shared tail is split by time).
 
 Per attack capture, bursts are numbered in time order. With 300 bursts: 1-210 -> train,
 211-255 -> validation, 256-300 -> test. Each cut lies in the gap between two bursts, and every

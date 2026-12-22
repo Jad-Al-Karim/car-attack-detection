@@ -1883,5 +1883,5 @@
     }
   },
   "runtime_s": 15138.0721778,
-  "artifact": "C:\\Users\\NTC\\Documents\\Visual Studio 2022\\both\\Car Attack Detection\\artifacts\\model.joblib"
+  "artifact": "artifacts/model.joblib"
 }

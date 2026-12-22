@@ -1,4 +1,4 @@
-"""Model bundle for the real-time service (B10, FIX_PLAN decision 11).
+"""Model bundle: everything needed to load the final model and score new frames.
 
 artifacts/model.joblib holds everything needed to score frames:
 model, class names (the label encoding), feature list, feature settings, versions and run id.

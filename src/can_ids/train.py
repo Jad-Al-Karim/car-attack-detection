@@ -1,4 +1,4 @@
-"""Sampling, tuning and evaluation (B2, B3, B6, B9, N6; FIX_PLAN decisions 4, 6, 6b; defaults D2, D5).
+"""Sampling, tuning on validation, and evaluation on test.
 
 - Normal is undersampled in the train part only; validation and test keep natural ratios (B3).
 - Every model is trained on the same seeded sample of the undersampled train part.

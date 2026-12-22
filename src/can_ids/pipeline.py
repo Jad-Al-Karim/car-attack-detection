@@ -134,7 +134,10 @@ def run(
     if save_model:
         from . import artifacts
 
-        report["artifact"] = str(artifacts.save_bundle(model, artifacts_dir / "model.joblib", report))
+        saved = Path(artifacts.save_bundle(model, artifacts_dir / "model.joblib", report)).resolve()
+        # record a project-relative path when possible, so committed reports hold no local paths
+        report["artifact"] = (saved.relative_to(config.PROJECT_ROOT).as_posix()
+                              if saved.is_relative_to(config.PROJECT_ROOT) else saved.name)
     (reports_dir / "runs").mkdir(parents=True, exist_ok=True)
     text = json.dumps(report, indent=2)
     (reports_dir / "runs" / f"run_{started}.json").write_text(text)

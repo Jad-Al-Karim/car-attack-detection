@@ -1,4 +1,4 @@
-"""The 10 compared models and the ID-only baseline (FIX_PLAN decision 6, default D1).
+"""The 10 compared models and the ID-only baseline.
 
 Every model gets exactly 6 configurations. Scaled models get a StandardScaler fit on the
 training sample only. LogisticRegression has no n_jobs argument (B7).

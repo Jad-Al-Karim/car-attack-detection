@@ -1,4 +1,4 @@
-"""Model features (FIX_PLAN decision 3). `Timestamp` is never a feature (B1).
+"""Model features. `Timestamp` is never a feature.
 
 Payload: can_id (integer), dlc, d0..d7 (PAD_VALUE = -1 where the frame has fewer bytes).
 Timing, causal (past frames only, in file order) and reset at every segment boundary (N12):

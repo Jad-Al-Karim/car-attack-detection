@@ -1,4 +1,4 @@
-"""Constants shared by the pipeline. See FIX_PLAN.md for the reasoning behind each value."""
+"""Constants shared by the pipeline: paths, seed, file names, classes and expected raw counts."""
 
 from __future__ import annotations
 
@@ -32,7 +32,7 @@ PAD_VALUE = -1  # data byte absent because DLC < 8
 SEGMENT_GAP_S = 1.0  # a time gap larger than this starts a new segment (N12)
 BURST_GAP_S = 1.0  # T frames further apart than this belong to different bursts
 
-# Real-data expectations, from VERIFICATION_REPORT.md (sections B5, N2, B1).
+# Real-data expectations: line, DLC and attack-frame counts measured on the HCRL files.
 # Checked when the pipeline runs on the real files; a mismatch stops the run.
 EXPECTED_REAL = {
     "lines": {

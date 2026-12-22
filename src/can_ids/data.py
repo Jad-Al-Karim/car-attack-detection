@@ -330,7 +330,7 @@ def build_dataset(raw_dir: Path = config.DEFAULT_RAW_DIR) -> Dataset:
 
 
 def check_real_expectations(ds: Dataset, expected: dict = config.EXPECTED_REAL) -> None:
-    """Compare against the counts measured in VERIFICATION_REPORT.md. Raises on any mismatch."""
+    """Compare against the expected counts in config.EXPECTED_REAL. Raises on any mismatch."""
     errors = []
     for name, st in ds.stats.items():
         if st.lines != expected["lines"][name]:

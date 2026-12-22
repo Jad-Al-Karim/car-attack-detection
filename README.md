@@ -153,7 +153,6 @@ jupyter nbconvert --to notebook --execute --inplace notebooks/01_data_report.ipy
 ├── reports/             # data_summary.json, metrics.json, runs/ (committed)
 ├── data/processed/      # parsed cache (git-ignored)
 ├── artifacts/           # model.joblib (git-ignored)
-├── FIX_PLAN.md, FIX_REPORT.md, VERIFICATION_REPORT.md   # review and fix history
 ├── .github/workflows/python-ci.yml   # ruff + pytest on Python 3.11 / 3.12
 ├── pyproject.toml, requirements.txt, requirements-dev.txt
 └── LICENSE
