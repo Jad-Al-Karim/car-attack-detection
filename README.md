@@ -158,8 +158,6 @@ jupyter nbconvert --to notebook --execute --inplace notebooks/01_data_report.ipy
 └── LICENSE
 ```
 
-The old cleaning pipeline left intermediate CSVs in the project folder. They are git-ignored, nothing uses them any more, and they can be deleted locally: `normal_dataset_clean_withR.csv`, `master_dataset_final.csv`, `final_clean_numeric_dataset.csv`, `balanced_training_data_final.csv` and `final_train_ready_scrubbed.csv`.
-
 ## Scope
 
 This is an offline benchmark of frame-level classifiers on one public dataset. It has no real-time service, no deployment and no tests on other vehicles. Per-model test scores are single-split numbers without confidence intervals.
