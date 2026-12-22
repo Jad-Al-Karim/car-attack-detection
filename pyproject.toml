@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "can_ids"
+version = "0.2.0"
+description = "CAN bus intrusion detection on the HCRL Car-Hacking dataset"
+requires-python = ">=3.11"
+license = "MIT"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+markers = ["data: needs the real raw data files in the project root (run locally)"]
+addopts = "-m 'not data'"
+
+[tool.ruff]
+line-length = 127
+target-version = "py311"
+extend-exclude = [".venv", "car_attack_detection_env"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B"]

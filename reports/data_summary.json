@@ -1,0 +1,86 @@
+{
+  "files": {
+    "DoS": {
+      "lines": 3665771,
+      "kept": 3665771,
+      "rejected": 0,
+      "dlc": {
+        "2": 31188,
+        "8": 3634583
+      },
+      "flags": {
+        "R": 3078250,
+        "T": 587521
+      }
+    },
+    "Fuzzy": {
+      "lines": 3838860,
+      "kept": 3838860,
+      "rejected": 0,
+      "dlc": {
+        "2": 34382,
+        "5": 53451,
+        "6": 3,
+        "8": 3751024
+      },
+      "flags": {
+        "R": 3347013,
+        "T": 491847
+      }
+    },
+    "Gear": {
+      "lines": 4443142,
+      "kept": 4443142,
+      "rejected": 0,
+      "dlc": {
+        "2": 40165,
+        "8": 4402977
+      },
+      "flags": {
+        "R": 3845890,
+        "T": 597252
+      }
+    },
+    "RPM": {
+      "lines": 4621702,
+      "kept": 4621702,
+      "rejected": 0,
+      "dlc": {
+        "2": 41476,
+        "8": 4580226
+      },
+      "flags": {
+        "R": 3966805,
+        "T": 654897
+      }
+    },
+    "normal_run": {
+      "lines": 988872,
+      "kept": 988871,
+      "rejected": 1,
+      "dlc": {
+        "2": 10129,
+        "5": 50606,
+        "8": 928136
+      },
+      "flags": {}
+    }
+  },
+  "shared_tail_frames": 891068,
+  "shared_tail_copies_removed": 2673204,
+  "class_counts_after_dedup": {
+    "DoS": 587521,
+    "Fuzzy": 491847,
+    "Gear": 597252,
+    "Normal": 11564754,
+    "RPM": 654897
+  },
+  "bursts_per_capture": {
+    "DoS": 300,
+    "Fuzzy": 300,
+    "Gear": 300,
+    "RPM": 300
+  },
+  "segments": 5,
+  "normal_run_frames": 988871
+}
